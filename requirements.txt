@@ -1,0 +1,5 @@
+opendecider==0.9.0
+gliclass==0.1.22
+decima-ai==2.5.1
+pyobjc-framework-Cocoa; sys_platform == "darwin"
+pyobjc-framework-ApplicationServices; sys_platform == "darwin"
